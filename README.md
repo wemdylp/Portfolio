@@ -15,7 +15,7 @@ Others:
 ---
 
 **How to View**
-- Visit the published site: [https://wendypesimo.github.io/Portfolio/]  
+- Visit the published site: [https://wemdylp.github.io/Portfolio/]  
 
 ---
 
